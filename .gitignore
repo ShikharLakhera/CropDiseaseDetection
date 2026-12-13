@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+db.sqlite3
+media/*
+!media/predictions/
+!media/posts/
+media/predictions/*
+!media/predictions/.gitkeep
+media/posts/*
+!media/posts/.gitkeep
+*.keras
+__pycache__/
+*.py[cod]
+*.sqlite3
+.DS_Store
