@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'community.apps.CommunityConfig',
     'moderation.apps.ModerationConfig',
     'notifications.apps.NotificationsConfig',
+    'pages.apps.PagesConfig',
 ]
 
 MIDDLEWARE = [

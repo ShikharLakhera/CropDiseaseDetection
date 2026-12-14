@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Contact | Fieldwise{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's talk about what's growing.</h1>
+    <p>Questions, feedback, or ideas for the project? This preview shows the planned contact experience.</p>
+</section>
+<section class="content-section contact-layout">
+    <div class="content-copy">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Tell us what's on your mind.</h2>
+        <p>The form below is a visual demo only. It does not send or save messages yet.</p>
+        <div class="notice">Demo form: your message will not be submitted.</div>
+    </div>
+    <form class="form-card" onsubmit="return false">
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" type="text" placeholder="Name">
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" type="email" placeholder="you@example.com">
+        <label for="contact-message">Your message</label>
+        <textarea id="contact-message" rows="5" placeholder="How can we help?"></textarea>
+        <button class="button" type="button">Send message (demo)</button>
+    </form>
+</section>
+{% endblock %}

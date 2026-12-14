@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Sign up | Fieldwise{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+    <div class="auth-card">
+        <p class="eyebrow">Join the community</p>
+        <h1>Create your account</h1>
+        <p class="muted">A place to learn, share, and grow together.</p>
+        <div class="notice">Demo screen: account creation is not connected yet.</div>
+        <form class="demo-form" onsubmit="return false">
+            <label for="signup-name">Display name</label>
+            <input id="signup-name" type="text" autocomplete="name" placeholder="How should we call you?">
+            <label for="signup-email">Email address</label>
+            <input id="signup-email" type="email" autocomplete="email" placeholder="you@example.com">
+            <label for="signup-password">Password</label>
+            <input id="signup-password" type="password" autocomplete="new-password" placeholder="Create a password">
+            <button class="button button-wide" type="button">Sign up (demo)</button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="{% url 'accounts:login' %}">Log in</a></p>
+    </div>
+</section>
+{% endblock %}

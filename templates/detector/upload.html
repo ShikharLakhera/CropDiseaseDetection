@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Leaf check | Fieldwise{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <p class="eyebrow">Crop health check</p>
+    <h1>A closer look starts with a leaf.</h1>
+    <p>Choose a clear photo to preview the planned upload experience. No image is uploaded or analyzed in this demo.</p>
+</section>
+<section class="upload-layout">
+    <div class="upload-card">
+        <div class="upload-icon" aria-hidden="true">+</div>
+        <h2>Add a leaf photo</h2>
+        <p>Use a well-lit photo with the leaf in focus. JPG or PNG recommended.</p>
+        <label class="file-picker" for="leaf-photo">Choose a photo</label>
+        <input id="leaf-photo" class="visually-hidden" type="file" accept="image/png,image/jpeg">
+        <span class="muted small-text">Demo only: selecting a file will not send it.</span>
+    </div>
+    <aside class="info-panel steps-panel">
+        <p class="eyebrow">How the planned check works</p>
+        <ol class="step-list">
+            <li><span>1</span><div><strong>Choose a photo</strong><p>Upload a clear image of the affected leaf.</p></div></li>
+            <li><span>2</span><div><strong>Identify the crop</strong><p>The first model estimates which crop is shown.</p></div></li>
+            <li><span>3</span><div><strong>Check for disease</strong><p>The second model estimates a possible disease.</p></div></li>
+            <li><span>4</span><div><strong>Review the result</strong><p>Use the result as a starting point for further guidance.</p></div></li>
+        </ol>
+    </aside>
+</section>
+<p class="disclaimer">AI results can be uncertain. Confirm important crop-health decisions with a qualified agriculture expert.</p>
+{% endblock %}

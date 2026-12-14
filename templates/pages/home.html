@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Fieldwise | Crop health, shared{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">A healthier harvest starts with a closer look</p>
+        <h1>Better crop care, <em>grown together.</em></h1>
+        <p class="hero-intro">Explore a welcoming space for crop health guidance, early disease detection, and practical knowledge shared by farming communities.</p>
+        <div class="hero-actions">
+            <a class="button" href="{% url 'detector:upload' %}">Try the detection demo <span aria-hidden="true">&rarr;</span></a>
+            <a class="text-link" href="{% url 'community:feed' %}">Visit the community</a>
+        </div>
+        <p class="demo-note">Early preview: detection and community content are sample screens.</p>
+    </div>
+    <div class="hero-art" aria-label="Illustration placeholder">
+        <div class="sun"></div>
+        <div class="field field-back"></div>
+        <div class="field field-front"></div>
+        <div class="leaf-mark">f.</div>
+        <p>Healthy fields<br>start with shared knowledge.</p>
+    </div>
+</section>
+
+<section class="section section-soft">
+    <div class="section-heading">
+        <p class="eyebrow">What you can do</p>
+        <h2>One place to learn and grow</h2>
+    </div>
+    <div class="card-grid three">
+        <article class="feature-card"><span class="card-icon">01</span><h3>Check a leaf</h3><p>Start with a photo and learn how a two-stage crop and disease check will work.</p><a href="{% url 'detector:upload' %}">Explore detection <span aria-hidden="true">&rarr;</span></a></article>
+        <article class="feature-card"><span class="card-icon">02</span><h3>Learn from farmers</h3><p>Browse a sample community feed built around real questions and shared experience.</p><a href="{% url 'community:feed' %}">Browse the feed <span aria-hidden="true">&rarr;</span></a></article>
+        <article class="feature-card"><span class="card-icon">03</span><h3>Find your next step</h3><p>Get to know the project, find support, or reach out with a question.</p><a href="{% url 'pages:about' %}">About the project <span aria-hidden="true">&rarr;</span></a></article>
+    </div>
+</section>
+
+<section class="cta-band">
+    <div><p class="eyebrow">Be part of the growing community</p><h2>Good advice grows when it's shared.</h2></div>
+    <a class="button button-light" href="{% url 'accounts:signup' %}">Create an account <span aria-hidden="true">&rarr;</span></a>
+</section>
+{% endblock %}

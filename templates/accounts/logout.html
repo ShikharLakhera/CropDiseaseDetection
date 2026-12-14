@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Logged out | Fieldwise{% endblock %}
+
+{% block content %}
+<section class="auth-wrap">
+    <div class="auth-card auth-message">
+        <span class="card-icon">03</span>
+        <p class="eyebrow">See you next time</p>
+        <h1>You're logged out.</h1>
+        <p class="muted">This is a preview of the screen shown after the real logout flow is connected.</p>
+        <a class="button button-wide" href="{% url 'accounts:login' %}">Return to log in</a>
+        <a class="text-link centered-link" href="{% url 'pages:home' %}">Back to home</a>
+    </div>
+</section>
+{% endblock %}

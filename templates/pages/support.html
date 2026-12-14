@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Support | Fieldwise{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <p class="eyebrow">Support</p>
+    <h1>A little help for your next step.</h1>
+    <p>Find answers about the planned detector, community, and your account. This is demo content and will be expanded as features are built.</p>
+</section>
+<section class="content-section support-layout">
+    <div class="content-copy">
+        <p class="eyebrow">Frequently asked questions</p>
+        <h2>Start with the basics.</h2>
+        <details class="faq-item"><summary>How will crop detection work?</summary><p>The planned system will use two image models: one to identify the crop and another to estimate a disease. Results should be treated as guidance, not a substitute for expert advice.</p></details>
+        <details class="faq-item"><summary>Can I share a detection?</summary><p>The planned flow lets a signed-in user share a saved prediction as a community post. That feature is not active in this demo.</p></details>
+        <details class="faq-item"><summary>Are the sample posts real?</summary><p>No. Any content shown in this preview is illustrative and is not advice about a real plant or treatment.</p></details>
+        <details class="faq-item"><summary>Where can I ask another question?</summary><p>Use the contact page to see the planned contact form. It is not connected to message delivery yet.</p></details>
+    </div>
+    <aside class="info-panel"><span class="eyebrow">Still need help?</span><h3>We'd like to hear from you.</h3><p>Send a note through the contact page when that feature is connected.</p><a class="text-link" href="{% url 'pages:contact' %}">Go to contact <span aria-hidden="true">&rarr;</span></a></aside>
+</section>
+{% endblock %}
